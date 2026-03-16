@@ -3,7 +3,7 @@ import { Text, View } from "react-native";
 export default function Index() {
   return (
     <View>
-      <Text>Prática 01 funcionando 🚀</Text>
+      <Text>Olá, Isadora! Meu primeiro App.</Text>
     </View>
   );
 }
